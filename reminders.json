@@ -113,7 +113,7 @@
 },
 {
 "f": "2026-12-01",
-"t": "17:00",
+"t": "20:00",
 "k": "2026-12-01:plaza",
 "title": "🛝 ¡A la plaza, Helena!",
 "body": "Son 30 minutos de juego. Tocá para ver qué jugamos hoy."
@@ -140,6 +140,13 @@
 "body": "Leé tus 3 palabras y decilas en inglés."
 },
 {
+"f": "2026-12-02",
+"t": "22:00",
+"k": "2026-12-02:lectura",
+"title": "📖 ¡Hoy hay cuento!",
+"body": "Hoy lee mamá. Cuento: El elefante Bernardo."
+},
+{
 "f": "2026-12-03",
 "t": "16:30",
 "k": "2026-12-03:ses",
@@ -148,7 +155,7 @@
 },
 {
 "f": "2026-12-03",
-"t": "17:00",
+"t": "20:00",
 "k": "2026-12-03:plaza",
 "title": "🛝 ¡A la plaza, Helena!",
 "body": "Son 30 minutos de juego. Tocá para ver qué jugamos hoy."
@@ -169,10 +176,17 @@
 },
 {
 "f": "2026-12-05",
-"t": "10:45",
+"t": "20:00",
 "k": "2026-12-05:plaza",
 "title": "🛝 ¡A la plaza, Helena!",
 "body": "Son 30 minutos de juego. Tocá para ver qué jugamos hoy."
+},
+{
+"f": "2026-12-06",
+"t": "22:00",
+"k": "2026-12-06:lectura",
+"title": "📖 ¡Hoy hay cuento!",
+"body": "Hoy lee papá. Cuento: El árbol de los libros."
 },
 {
 "f": "2026-12-07",
@@ -204,10 +218,17 @@
 },
 {
 "f": "2026-12-08",
-"t": "17:00",
+"t": "20:00",
 "k": "2026-12-08:plaza",
 "title": "🛝 ¡A la plaza, Helena!",
 "body": "Son 30 minutos de juego. Tocá para ver qué jugamos hoy."
+},
+{
+"f": "2026-12-08",
+"t": "22:00",
+"k": "2026-12-08:lectura",
+"title": "📖 ¡Hoy hay cuento!",
+"body": "Hoy lee mamá. Cuento: Uga la tortuga."
 },
 {
 "f": "2026-12-09",
@@ -239,7 +260,7 @@
 },
 {
 "f": "2026-12-10",
-"t": "17:00",
+"t": "20:00",
 "k": "2026-12-10:plaza",
 "title": "🛝 ¡A la plaza, Helena!",
 "body": "Son 30 minutos de juego. Tocá para ver qué jugamos hoy."
@@ -260,10 +281,17 @@
 },
 {
 "f": "2026-12-12",
-"t": "10:45",
+"t": "20:00",
 "k": "2026-12-12:plaza",
 "title": "🛝 ¡A la plaza, Helena!",
 "body": "Son 30 minutos de juego. Tocá para ver qué jugamos hoy."
+},
+{
+"f": "2026-12-13",
+"t": "22:00",
+"k": "2026-12-13:lectura",
+"title": "📖 ¡Hoy hay cuento!",
+"body": "Hoy lee papá. Cuento: La montaña y el pájaro."
 },
 {
 "f": "2026-12-14",
@@ -295,10 +323,17 @@
 },
 {
 "f": "2026-12-15",
-"t": "17:00",
+"t": "20:00",
 "k": "2026-12-15:plaza",
 "title": "🛝 ¡A la plaza, Helena!",
 "body": "Son 30 minutos de juego. Tocá para ver qué jugamos hoy."
+},
+{
+"f": "2026-12-15",
+"t": "22:00",
+"k": "2026-12-15:lectura",
+"title": "📖 ¡Hoy hay cuento!",
+"body": "Hoy lee mamá. Cuento: La liebre y la tortuga."
 },
 {
 "f": "2026-12-16",
@@ -330,7 +365,7 @@
 },
 {
 "f": "2026-12-17",
-"t": "17:00",
+"t": "20:00",
 "k": "2026-12-17:plaza",
 "title": "🛝 ¡A la plaza, Helena!",
 "body": "Son 30 minutos de juego. Tocá para ver qué jugamos hoy."
@@ -351,9 +386,16 @@
 },
 {
 "f": "2026-12-19",
-"t": "10:45",
+"t": "20:00",
 "k": "2026-12-19:plaza",
 "title": "🛝 ¡A la plaza, Helena!",
 "body": "Son 30 minutos de juego. Tocá para ver qué jugamos hoy."
+},
+{
+"f": "2026-12-20",
+"t": "22:00",
+"k": "2026-12-20:lectura",
+"title": "📖 ¡Hoy hay cuento!",
+"body": "Hoy lee papá. Cuento: Leo y su bicicleta."
 }
 ]
