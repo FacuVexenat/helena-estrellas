@@ -219,9 +219,9 @@
 {
 "f": "2026-12-08",
 "t": "20:00",
-"k": "2026-12-08:plaza",
-"title": "🛝 ¡A la plaza, Helena!",
-"body": "Son 30 minutos de juego. Tocá para ver qué jugamos hoy."
+"k": "2026-12-08:entreno",
+"title": "💪 ¡Hora de entrenar, Helena!",
+"body": "Tocá para escuchar los ejercicios de hoy."
 },
 {
 "f": "2026-12-08",
@@ -282,7 +282,14 @@
 {
 "f": "2026-12-12",
 "t": "20:00",
-"k": "2026-12-12:plaza",
+"k": "2026-12-12:entreno",
+"title": "💪 ¡Hora de entrenar, Helena!",
+"body": "Tocá para escuchar los ejercicios de hoy."
+},
+{
+"f": "2026-12-13",
+"t": "20:00",
+"k": "2026-12-13:plaza",
 "title": "🛝 ¡A la plaza, Helena!",
 "body": "Son 30 minutos de juego. Tocá para ver qué jugamos hoy."
 },
@@ -302,17 +309,24 @@
 },
 {
 "f": "2026-12-14",
-"t": "20:00",
+"t": "19:00",
 "k": "2026-12-14:ses",
 "title": "⭐ ¡Letras y palabras, Helena!",
 "body": "Es hora de tu misión: Letra N. Tocá para escuchar qué hacer."
 },
 {
 "f": "2026-12-14",
-"t": "20:25",
+"t": "19:25",
 "k": "2026-12-14:leo",
 "title": "📚 ¡Leo y hablo inglés!",
 "body": "Leé tus 3 palabras y decilas en inglés."
+},
+{
+"f": "2026-12-14",
+"t": "20:00",
+"k": "2026-12-14:plaza",
+"title": "🛝 ¡A la plaza, Helena!",
+"body": "Son 30 minutos de juego. Tocá para ver qué jugamos hoy."
 },
 {
 "f": "2026-12-15",
@@ -324,9 +338,9 @@
 {
 "f": "2026-12-15",
 "t": "20:00",
-"k": "2026-12-15:plaza",
-"title": "🛝 ¡A la plaza, Helena!",
-"body": "Son 30 minutos de juego. Tocá para ver qué jugamos hoy."
+"k": "2026-12-15:entreno",
+"title": "💪 ¡Hora de entrenar, Helena!",
+"body": "Tocá para escuchar los ejercicios de hoy."
 },
 {
 "f": "2026-12-15",
@@ -387,7 +401,14 @@
 {
 "f": "2026-12-19",
 "t": "20:00",
-"k": "2026-12-19:plaza",
+"k": "2026-12-19:entreno",
+"title": "💪 ¡Hora de entrenar, Helena!",
+"body": "Tocá para escuchar los ejercicios de hoy."
+},
+{
+"f": "2026-12-20",
+"t": "20:00",
+"k": "2026-12-20:plaza",
 "title": "🛝 ¡A la plaza, Helena!",
 "body": "Son 30 minutos de juego. Tocá para ver qué jugamos hoy."
 },
