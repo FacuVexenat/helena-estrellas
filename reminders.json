@@ -330,6 +330,13 @@
 },
 {
 "f": "2026-12-15",
+"t": "10:00",
+"k": "2026-12-15:estudio",
+"title": "📒 ¡Hora de tu tarea, Helena!",
+"body": "En el cuaderno: 2 renglones de la N mayúscula y la palabra NENA. Después contar cuántas N escribió."
+},
+{
+"f": "2026-12-15",
 "t": "16:30",
 "k": "2026-12-15:ses",
 "title": "⭐ ¡English time, Helena!",
@@ -348,6 +355,13 @@
 "k": "2026-12-15:lectura",
 "title": "📖 ¡Hoy hay cuento!",
 "body": "Hoy lee mamá. Cuento: La liebre y la tortuga."
+},
+{
+"f": "2026-12-16",
+"t": "10:00",
+"k": "2026-12-16:estudio",
+"title": "📒 ¡Hora de tu tarea, Helena!",
+"body": "Escribir los números del 1 al 20 en el cuaderno. Mamá o papá tapa uno y ella dice cuál falta."
 },
 {
 "f": "2026-12-16",
@@ -372,6 +386,13 @@
 },
 {
 "f": "2026-12-17",
+"t": "10:00",
+"k": "2026-12-17:estudio",
+"title": "📒 ¡Hora de tu tarea, Helena!",
+"body": "Leer en voz alta «MI MAMÁ ME AMA» y «EL PATO TOMA SOPA», copiarlas y dibujar una."
+},
+{
+"f": "2026-12-17",
 "t": "16:30",
 "k": "2026-12-17:ses",
 "title": "⭐ ¡Letras y palabras, Helena!",
@@ -383,6 +404,13 @@
 "k": "2026-12-17:plaza",
 "title": "🛝 ¡A la plaza, Helena!",
 "body": "Son 30 minutos de juego. Tocá para ver qué jugamos hoy."
+},
+{
+"f": "2026-12-18",
+"t": "10:00",
+"k": "2026-12-18:estudio",
+"title": "📒 ¡Hora de tu tarea, Helena!",
+"body": "Ficha de 6 sumas hasta 10 con dibujos (ej.: 3 manzanas + 2 manzanas). Resolver contando."
 },
 {
 "f": "2026-12-18",
@@ -400,10 +428,24 @@
 },
 {
 "f": "2026-12-19",
+"t": "11:00",
+"k": "2026-12-19:estudio",
+"title": "📒 ¡Hora de tu tarea, Helena!",
+"body": "Dibujar 5 cosas y pintarlas; decir el color en inglés (red, blue, yellow, green, pink)."
+},
+{
+"f": "2026-12-19",
 "t": "20:00",
 "k": "2026-12-19:entreno",
 "title": "💪 ¡Hora de entrenar, Helena!",
 "body": "Tocá para escuchar los ejercicios de hoy."
+},
+{
+"f": "2026-12-20",
+"t": "10:30",
+"k": "2026-12-20:estudio",
+"title": "📒 ¡Hora de tu tarea, Helena!",
+"body": "Leer las palabras de la semana: LUNA, MANO, NIDO, NENA, PINO. Elegir 2 y escribirlas."
 },
 {
 "f": "2026-12-20",
