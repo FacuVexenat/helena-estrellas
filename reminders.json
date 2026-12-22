@@ -550,7 +550,14 @@
 "t": "08:45",
 "k": "2026-12-18:agua1",
 "title": "💧 ¡Hora de tomar agua, Helena!",
-"body": "Vaso de agua 1/6 (al levantarte)"
+"body": "Vaso de agua 1/4 (al levantarte)"
+},
+{
+"f": "2026-12-18",
+"t": "09:15",
+"k": "2026-12-18:movilidad",
+"title": "🧘 ¡A moverse, Helena!",
+"body": "Movilidad: Yoga de animales"
 },
 {
 "f": "2026-12-18",
@@ -561,24 +568,24 @@
 },
 {
 "f": "2026-12-18",
-"t": "11:00",
-"k": "2026-12-18:agua2",
-"title": "💧 ¡Hora de tomar agua, Helena!",
-"body": "Vaso de agua 2/6 (a media mañana)"
+"t": "10:30",
+"k": "2026-12-18:leer",
+"title": "🔤 ¡Hora de leer, Helena!",
+"body": "Leer en voz alta: MESA, PATO, LUNA, SOPA, NENA."
 },
 {
 "f": "2026-12-18",
 "t": "12:30",
-"k": "2026-12-18:agua3",
+"k": "2026-12-18:agua2",
 "title": "💧 ¡Hora de tomar agua, Helena!",
-"body": "Vaso de agua 3/6 (con el almuerzo)"
+"body": "Vaso de agua 2/4 (con el almuerzo)"
 },
 {
 "f": "2026-12-18",
 "t": "16:00",
-"k": "2026-12-18:agua4",
+"k": "2026-12-18:agua3",
 "title": "💧 ¡Hora de tomar agua, Helena!",
-"body": "Vaso de agua 4/6 (con la merienda)"
+"body": "Vaso de agua 3/4 (con la merienda)"
 },
 {
 "f": "2026-12-18",
@@ -589,24 +596,24 @@
 },
 {
 "f": "2026-12-18",
-"t": "19:30",
-"k": "2026-12-18:agua5",
-"title": "💧 ¡Hora de tomar agua, Helena!",
-"body": "Vaso de agua 5/6 (de la tarde)"
-},
-{
-"f": "2026-12-18",
 "t": "21:30",
-"k": "2026-12-18:agua6",
+"k": "2026-12-18:agua4",
 "title": "💧 ¡Hora de tomar agua, Helena!",
-"body": "Vaso de agua 6/6 (con la cena)"
+"body": "Vaso de agua 4/4 (con la cena)"
 },
 {
 "f": "2026-12-19",
 "t": "08:45",
 "k": "2026-12-19:agua1",
 "title": "💧 ¡Hora de tomar agua, Helena!",
-"body": "Vaso de agua 1/7 (al levantarte)"
+"body": "Vaso de agua 1/4 (al levantarte)"
+},
+{
+"f": "2026-12-19",
+"t": "09:15",
+"k": "2026-12-19:movilidad",
+"title": "🧘 ¡A moverse, Helena!",
+"body": "Movilidad: Movilidad de articulaciones"
 },
 {
 "f": "2026-12-19",
@@ -620,35 +627,28 @@
 "t": "11:00",
 "k": "2026-12-19:estudio",
 "title": "📒 ¡Hora de tu tarea, Helena!",
-"body": "Dibujar 5 cosas y pintarlas; decir el color en inglés (red, blue, yellow, green, pink)."
+"body": "Copiar MAMÁ, PAPÁ, MAPA, PUMA en el cuaderno, una por renglón."
 },
 {
 "f": "2026-12-19",
-"t": "11:00",
-"k": "2026-12-19:agua2",
-"title": "💧 ¡Hora de tomar agua, Helena!",
-"body": "Vaso de agua 2/7 (a media mañana)"
+"t": "11:30",
+"k": "2026-12-19:leer",
+"title": "🔤 ¡Hora de leer, Helena!",
+"body": "Leer: «MI MAMÁ ME AMA», «EL PATO TOMA SOPA», «LA NENA SALTA»."
 },
 {
 "f": "2026-12-19",
 "t": "12:30",
-"k": "2026-12-19:agua3",
+"k": "2026-12-19:agua2",
 "title": "💧 ¡Hora de tomar agua, Helena!",
-"body": "Vaso de agua 3/7 (con el almuerzo)"
+"body": "Vaso de agua 2/4 (con el almuerzo)"
 },
 {
 "f": "2026-12-19",
 "t": "16:00",
-"k": "2026-12-19:agua4",
+"k": "2026-12-19:agua3",
 "title": "💧 ¡Hora de tomar agua, Helena!",
-"body": "Vaso de agua 4/7 (con la merienda)"
-},
-{
-"f": "2026-12-19",
-"t": "19:45",
-"k": "2026-12-19:agua5",
-"title": "💧 ¡Hora de tomar agua, Helena!",
-"body": "Vaso de agua 5/7 (antes de la actividad)"
+"body": "Vaso de agua 3/4 (con la merienda)"
 },
 {
 "f": "2026-12-19",
@@ -659,24 +659,31 @@
 },
 {
 "f": "2026-12-19",
-"t": "20:35",
-"k": "2026-12-19:agua6",
-"title": "💧 ¡Hora de tomar agua, Helena!",
-"body": "Vaso de agua 6/7 (después de entrenar)"
+"t": "20:30",
+"k": "2026-12-19:flex",
+"title": "🤸 ¡Hora de estirar, Helena!",
+"body": "Mariposa, pinza (tocar la punta de los pies), postura del niño y gato-vaca: 20 segundos cada uno, sin rebotar."
 },
 {
 "f": "2026-12-19",
 "t": "21:30",
-"k": "2026-12-19:agua7",
+"k": "2026-12-19:agua4",
 "title": "💧 ¡Hora de tomar agua, Helena!",
-"body": "Vaso de agua 7/7 (con la cena)"
+"body": "Vaso de agua 4/4 (con la cena)"
 },
 {
 "f": "2026-12-20",
 "t": "08:45",
 "k": "2026-12-20:agua1",
 "title": "💧 ¡Hora de tomar agua, Helena!",
-"body": "Vaso de agua 1/6 (al levantarte)"
+"body": "Vaso de agua 1/4 (al levantarte)"
+},
+{
+"f": "2026-12-20",
+"t": "09:30",
+"k": "2026-12-20:movilidad",
+"title": "🧘 ¡A moverse, Helena!",
+"body": "Movilidad: Yoga para empezar el día"
 },
 {
 "f": "2026-12-20",
@@ -688,30 +695,23 @@
 {
 "f": "2026-12-20",
 "t": "11:00",
-"k": "2026-12-20:agua2",
-"title": "💧 ¡Hora de tomar agua, Helena!",
-"body": "Vaso de agua 2/6 (a media mañana)"
+"k": "2026-12-20:leer",
+"title": "🔤 ¡Hora de leer, Helena!",
+"body": "Con un libro de cuentos, buscar 3 palabras que ya sabe leer."
 },
 {
 "f": "2026-12-20",
 "t": "12:30",
-"k": "2026-12-20:agua3",
+"k": "2026-12-20:agua2",
 "title": "💧 ¡Hora de tomar agua, Helena!",
-"body": "Vaso de agua 3/6 (con el almuerzo)"
+"body": "Vaso de agua 2/4 (con el almuerzo)"
 },
 {
 "f": "2026-12-20",
 "t": "16:00",
-"k": "2026-12-20:agua4",
+"k": "2026-12-20:agua3",
 "title": "💧 ¡Hora de tomar agua, Helena!",
-"body": "Vaso de agua 4/6 (con la merienda)"
-},
-{
-"f": "2026-12-20",
-"t": "19:45",
-"k": "2026-12-20:agua5",
-"title": "💧 ¡Hora de tomar agua, Helena!",
-"body": "Vaso de agua 5/6 (antes de la actividad)"
+"body": "Vaso de agua 3/4 (con la merienda)"
 },
 {
 "f": "2026-12-20",
@@ -723,9 +723,9 @@
 {
 "f": "2026-12-20",
 "t": "21:30",
-"k": "2026-12-20:agua6",
+"k": "2026-12-20:agua4",
 "title": "💧 ¡Hora de tomar agua, Helena!",
-"body": "Vaso de agua 6/6 (con la cena)"
+"body": "Vaso de agua 4/4 (con la cena)"
 },
 {
 "f": "2026-12-20",
@@ -733,5 +733,817 @@
 "k": "2026-12-20:lectura",
 "title": "📖 ¡Hoy hay cuento!",
 "body": "Hoy lee papá. Cuento: Leo y su bicicleta."
+},
+{
+"f": "2026-12-21",
+"t": "08:45",
+"k": "2026-12-21:agua1",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 1/4 (al levantarte)"
+},
+{
+"f": "2026-12-21",
+"t": "09:15",
+"k": "2026-12-21:movilidad",
+"title": "🧘 ¡A moverse, Helena!",
+"body": "Movilidad: Yoga del mar"
+},
+{
+"f": "2026-12-21",
+"t": "10:00",
+"k": "2026-12-21:estudio",
+"title": "📒 ¡Hora de tu tarea, Helena!",
+"body": "Dos renglones de la D mayúscula y las palabras DEDO y DADO."
+},
+{
+"f": "2026-12-21",
+"t": "10:30",
+"k": "2026-12-21:leer",
+"title": "🔤 ¡Hora de leer, Helena!",
+"body": "Leer DA DE DI DO DU salteadas y DEDO, DADO."
+},
+{
+"f": "2026-12-21",
+"t": "12:30",
+"k": "2026-12-21:agua2",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 2/4 (con el almuerzo)"
+},
+{
+"f": "2026-12-21",
+"t": "16:00",
+"k": "2026-12-21:agua3",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 3/4 (con la merienda)"
+},
+{
+"f": "2026-12-21",
+"t": "16:30",
+"k": "2026-12-21:ses",
+"title": "⭐ ¡Letras y palabras, Helena!",
+"body": "Es hora de tu misión: Letra D. Tocá para escuchar qué hacer."
+},
+{
+"f": "2026-12-21",
+"t": "20:00",
+"k": "2026-12-21:plaza",
+"title": "🛝 ¡A la plaza, Helena!",
+"body": "Son 30 minutos de juego. Tocá para ver qué jugamos hoy."
+},
+{
+"f": "2026-12-21",
+"t": "21:30",
+"k": "2026-12-21:agua4",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 4/4 (con la cena)"
+},
+{
+"f": "2026-12-21",
+"t": "22:00",
+"k": "2026-12-21:lectura",
+"title": "📖 ¡Hoy hay cuento!",
+"body": "Hoy lee mamá. Cuento: El huevo que pía."
+},
+{
+"f": "2026-12-22",
+"t": "08:45",
+"k": "2026-12-22:agua1",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 1/4 (al levantarte)"
+},
+{
+"f": "2026-12-22",
+"t": "09:15",
+"k": "2026-12-22:movilidad",
+"title": "🧘 ¡A moverse, Helena!",
+"body": "Movilidad: Yoga de animales"
+},
+{
+"f": "2026-12-22",
+"t": "10:00",
+"k": "2026-12-22:estudio",
+"title": "📒 ¡Hora de tu tarea, Helena!",
+"body": "Copiar DEDO, DAMA, NUDO, DUNA y subrayar la D en cada una."
+},
+{
+"f": "2026-12-22",
+"t": "10:30",
+"k": "2026-12-22:leer",
+"title": "🔤 ¡Hora de leer, Helena!",
+"body": "Leer DEDO, DADO, DAMA, NUDO, DUNA."
+},
+{
+"f": "2026-12-22",
+"t": "12:30",
+"k": "2026-12-22:agua2",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 2/4 (con el almuerzo)"
+},
+{
+"f": "2026-12-22",
+"t": "16:00",
+"k": "2026-12-22:agua3",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 3/4 (con la merienda)"
+},
+{
+"f": "2026-12-22",
+"t": "16:30",
+"k": "2026-12-22:ses",
+"title": "⭐ ¡English time, Helena!",
+"body": "Es hora de tu misión: Christmas words. Tocá para escuchar qué hacer."
+},
+{
+"f": "2026-12-22",
+"t": "20:00",
+"k": "2026-12-22:entreno",
+"title": "💪 ¡Hora de entrenar, Helena!",
+"body": "Tocá para escuchar los ejercicios de hoy."
+},
+{
+"f": "2026-12-22",
+"t": "20:30",
+"k": "2026-12-22:flex",
+"title": "🤸 ¡Hora de estirar, Helena!",
+"body": "Mariposa, pinza (tocar la punta de los pies), postura del niño y gato-vaca: 20 segundos cada uno, sin rebotar."
+},
+{
+"f": "2026-12-22",
+"t": "21:30",
+"k": "2026-12-22:agua4",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 4/4 (con la cena)"
+},
+{
+"f": "2026-12-23",
+"t": "08:45",
+"k": "2026-12-23:agua1",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 1/4 (al levantarte)"
+},
+{
+"f": "2026-12-23",
+"t": "09:15",
+"k": "2026-12-23:movilidad",
+"title": "🧘 ¡A moverse, Helena!",
+"body": "Movilidad: Movilidad de articulaciones"
+},
+{
+"f": "2026-12-23",
+"t": "10:00",
+"k": "2026-12-23:estudio",
+"title": "📒 ¡Hora de tu tarea, Helena!",
+"body": "Escribir HELENA tres veces, cada vez más prolijo, y MAMÁ y PAPÁ."
+},
+{
+"f": "2026-12-23",
+"t": "10:30",
+"k": "2026-12-23:leer",
+"title": "🔤 ¡Hora de leer, Helena!",
+"body": "Leer «DAME LA MANO» y «EL DEDO DE MAMÁ»."
+},
+{
+"f": "2026-12-23",
+"t": "12:30",
+"k": "2026-12-23:agua2",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 2/4 (con el almuerzo)"
+},
+{
+"f": "2026-12-23",
+"t": "16:00",
+"k": "2026-12-23:agua3",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 3/4 (con la merienda)"
+},
+{
+"f": "2026-12-23",
+"t": "16:30",
+"k": "2026-12-23:ses",
+"title": "⭐ ¡Desafío de lógica, Helena!",
+"body": "Es hora de tu misión: Patrones que crecen. Tocá para escuchar qué hacer."
+},
+{
+"f": "2026-12-23",
+"t": "21:30",
+"k": "2026-12-23:agua4",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 4/4 (con la cena)"
+},
+{
+"f": "2026-12-24",
+"t": "08:45",
+"k": "2026-12-24:agua1",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 1/4 (al levantarte)"
+},
+{
+"f": "2026-12-24",
+"t": "09:30",
+"k": "2026-12-24:movilidad",
+"title": "🧘 ¡A moverse, Helena!",
+"body": "Movilidad: Yoga para empezar el día"
+},
+{
+"f": "2026-12-24",
+"t": "10:30",
+"k": "2026-12-24:estudio",
+"title": "📒 ¡Hora de tu tarea, Helena!",
+"body": "Dibujar una tarjeta y escribir FELIZ NAVIDAD copiando el modelo."
+},
+{
+"f": "2026-12-24",
+"t": "11:00",
+"k": "2026-12-24:leer",
+"title": "🔤 ¡Hora de leer, Helena!",
+"body": "Leer las tarjetas: MESA, PAN, LUNA, NIDO."
+},
+{
+"f": "2026-12-24",
+"t": "12:30",
+"k": "2026-12-24:agua2",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 2/4 (con el almuerzo)"
+},
+{
+"f": "2026-12-24",
+"t": "16:00",
+"k": "2026-12-24:agua3",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 3/4 (con la merienda)"
+},
+{
+"f": "2026-12-24",
+"t": "21:30",
+"k": "2026-12-24:agua4",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 4/4 (con la cena)"
+},
+{
+"f": "2026-12-25",
+"t": "08:45",
+"k": "2026-12-25:agua1",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 1/4 (al levantarte)"
+},
+{
+"f": "2026-12-25",
+"t": "12:30",
+"k": "2026-12-25:agua2",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 2/4 (con el almuerzo)"
+},
+{
+"f": "2026-12-25",
+"t": "16:00",
+"k": "2026-12-25:agua3",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 3/4 (con la merienda)"
+},
+{
+"f": "2026-12-25",
+"t": "21:30",
+"k": "2026-12-25:agua4",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 4/4 (con la cena)"
+},
+{
+"f": "2026-12-26",
+"t": "08:45",
+"k": "2026-12-26:agua1",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 1/4 (al levantarte)"
+},
+{
+"f": "2026-12-26",
+"t": "09:15",
+"k": "2026-12-26:movilidad",
+"title": "🧘 ¡A moverse, Helena!",
+"body": "Movilidad: Yoga de animales"
+},
+{
+"f": "2026-12-26",
+"t": "10:00",
+"k": "2026-12-26:ses",
+"title": "⭐ ¡Desafío de lógica, Helena!",
+"body": "Es hora de tu misión: Largo, corto, alto y bajo. Tocá para escuchar qué hacer."
+},
+{
+"f": "2026-12-26",
+"t": "11:00",
+"k": "2026-12-26:estudio",
+"title": "📒 ¡Hora de tu tarea, Helena!",
+"body": "Dictado de 4 palabras: MANO, DEDO, SOPA, LUNA. Corregir juntas sin tachar."
+},
+{
+"f": "2026-12-26",
+"t": "11:30",
+"k": "2026-12-26:leer",
+"title": "🔤 ¡Hora de leer, Helena!",
+"body": "Mamá o papá escribe 3 frases cortas y ella las lee."
+},
+{
+"f": "2026-12-26",
+"t": "12:30",
+"k": "2026-12-26:agua2",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 2/4 (con el almuerzo)"
+},
+{
+"f": "2026-12-26",
+"t": "16:00",
+"k": "2026-12-26:agua3",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 3/4 (con la merienda)"
+},
+{
+"f": "2026-12-26",
+"t": "20:00",
+"k": "2026-12-26:entreno",
+"title": "💪 ¡Hora de entrenar, Helena!",
+"body": "Tocá para escuchar los ejercicios de hoy."
+},
+{
+"f": "2026-12-26",
+"t": "20:30",
+"k": "2026-12-26:flex",
+"title": "🤸 ¡Hora de estirar, Helena!",
+"body": "Mariposa, pinza (tocar la punta de los pies), postura del niño y gato-vaca: 20 segundos cada uno, sin rebotar."
+},
+{
+"f": "2026-12-26",
+"t": "21:30",
+"k": "2026-12-26:agua4",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 4/4 (con la cena)"
+},
+{
+"f": "2026-12-27",
+"t": "08:45",
+"k": "2026-12-27:agua1",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 1/4 (al levantarte)"
+},
+{
+"f": "2026-12-27",
+"t": "09:30",
+"k": "2026-12-27:movilidad",
+"title": "🧘 ¡A moverse, Helena!",
+"body": "Movilidad: Movilidad de articulaciones"
+},
+{
+"f": "2026-12-27",
+"t": "10:30",
+"k": "2026-12-27:estudio",
+"title": "📒 ¡Hora de tu tarea, Helena!",
+"body": "Completar la sílaba que falta: DE_O, LU_A, PA_O, ME_A."
+},
+{
+"f": "2026-12-27",
+"t": "11:00",
+"k": "2026-12-27:leer",
+"title": "🔤 ¡Hora de leer, Helena!",
+"body": "Unir cada palabra con su dibujo (8 tarjetas)."
+},
+{
+"f": "2026-12-27",
+"t": "12:30",
+"k": "2026-12-27:agua2",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 2/4 (con el almuerzo)"
+},
+{
+"f": "2026-12-27",
+"t": "16:00",
+"k": "2026-12-27:agua3",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 3/4 (con la merienda)"
+},
+{
+"f": "2026-12-27",
+"t": "20:00",
+"k": "2026-12-27:plaza",
+"title": "🛝 ¡A la plaza, Helena!",
+"body": "Son 30 minutos de juego. Tocá para ver qué jugamos hoy."
+},
+{
+"f": "2026-12-27",
+"t": "21:30",
+"k": "2026-12-27:agua4",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 4/4 (con la cena)"
+},
+{
+"f": "2026-12-27",
+"t": "22:00",
+"k": "2026-12-27:lectura",
+"title": "📖 ¡Hoy hay cuento!",
+"body": "Hoy lee papá. Cuento: El pajarito perezoso."
+},
+{
+"f": "2026-12-28",
+"t": "08:45",
+"k": "2026-12-28:agua1",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 1/4 (al levantarte)"
+},
+{
+"f": "2026-12-28",
+"t": "09:15",
+"k": "2026-12-28:movilidad",
+"title": "🧘 ¡A moverse, Helena!",
+"body": "Movilidad: Yoga para empezar el día"
+},
+{
+"f": "2026-12-28",
+"t": "10:00",
+"k": "2026-12-28:estudio",
+"title": "📒 ¡Hora de tu tarea, Helena!",
+"body": "Dos renglones de la R mayúscula y las palabras RANA y RAMO."
+},
+{
+"f": "2026-12-28",
+"t": "10:30",
+"k": "2026-12-28:leer",
+"title": "🔤 ¡Hora de leer, Helena!",
+"body": "Leer RA RE RI RO RU y RANA, RAMO."
+},
+{
+"f": "2026-12-28",
+"t": "12:30",
+"k": "2026-12-28:agua2",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 2/4 (con el almuerzo)"
+},
+{
+"f": "2026-12-28",
+"t": "16:00",
+"k": "2026-12-28:agua3",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 3/4 (con la merienda)"
+},
+{
+"f": "2026-12-28",
+"t": "16:30",
+"k": "2026-12-28:ses",
+"title": "⭐ ¡Letras y palabras, Helena!",
+"body": "Es hora de tu misión: Letra R. Tocá para escuchar qué hacer."
+},
+{
+"f": "2026-12-28",
+"t": "20:00",
+"k": "2026-12-28:plaza",
+"title": "🛝 ¡A la plaza, Helena!",
+"body": "Son 30 minutos de juego. Tocá para ver qué jugamos hoy."
+},
+{
+"f": "2026-12-28",
+"t": "21:30",
+"k": "2026-12-28:agua4",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 4/4 (con la cena)"
+},
+{
+"f": "2026-12-29",
+"t": "08:45",
+"k": "2026-12-29:agua1",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 1/4 (al levantarte)"
+},
+{
+"f": "2026-12-29",
+"t": "09:15",
+"k": "2026-12-29:movilidad",
+"title": "🧘 ¡A moverse, Helena!",
+"body": "Movilidad: Yoga del mar"
+},
+{
+"f": "2026-12-29",
+"t": "10:00",
+"k": "2026-12-29:estudio",
+"title": "📒 ¡Hora de tu tarea, Helena!",
+"body": "Copiar «LA RANA SALTA» y «EL DADO ES ROJO» y dibujar una."
+},
+{
+"f": "2026-12-29",
+"t": "10:30",
+"k": "2026-12-29:leer",
+"title": "🔤 ¡Hora de leer, Helena!",
+"body": "Leer RANA, RAMO, ROSA, RISA, RUEDA."
+},
+{
+"f": "2026-12-29",
+"t": "12:30",
+"k": "2026-12-29:agua2",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 2/4 (con el almuerzo)"
+},
+{
+"f": "2026-12-29",
+"t": "16:00",
+"k": "2026-12-29:agua3",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 3/4 (con la merienda)"
+},
+{
+"f": "2026-12-29",
+"t": "16:30",
+"k": "2026-12-29:ses",
+"title": "⭐ ¡English time, Helena!",
+"body": "Es hora de tu misión: Food. Tocá para escuchar qué hacer."
+},
+{
+"f": "2026-12-29",
+"t": "20:00",
+"k": "2026-12-29:entreno",
+"title": "💪 ¡Hora de entrenar, Helena!",
+"body": "Tocá para escuchar los ejercicios de hoy."
+},
+{
+"f": "2026-12-29",
+"t": "20:30",
+"k": "2026-12-29:flex",
+"title": "🤸 ¡Hora de estirar, Helena!",
+"body": "Mariposa, pinza (tocar la punta de los pies), postura del niño y gato-vaca: 20 segundos cada uno, sin rebotar."
+},
+{
+"f": "2026-12-29",
+"t": "21:30",
+"k": "2026-12-29:agua4",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 4/4 (con la cena)"
+},
+{
+"f": "2026-12-29",
+"t": "22:00",
+"k": "2026-12-29:lectura",
+"title": "📖 ¡Hoy hay cuento!",
+"body": "Hoy lee mamá. Cuento: Atilio, el oso hormiguero que soñaba con volar."
+},
+{
+"f": "2026-12-30",
+"t": "08:45",
+"k": "2026-12-30:agua1",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 1/4 (al levantarte)"
+},
+{
+"f": "2026-12-30",
+"t": "09:15",
+"k": "2026-12-30:movilidad",
+"title": "🧘 ¡A moverse, Helena!",
+"body": "Movilidad: Yoga de animales"
+},
+{
+"f": "2026-12-30",
+"t": "10:00",
+"k": "2026-12-30:estudio",
+"title": "📒 ¡Hora de tu tarea, Helena!",
+"body": "Escribir los números del 1 al 30 en el cuaderno."
+},
+{
+"f": "2026-12-30",
+"t": "10:30",
+"k": "2026-12-30:leer",
+"title": "🔤 ¡Hora de leer, Helena!",
+"body": "Leer «LA RANA SALTA» y «LA ROSA ES ROJA»."
+},
+{
+"f": "2026-12-30",
+"t": "12:30",
+"k": "2026-12-30:agua2",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 2/4 (con el almuerzo)"
+},
+{
+"f": "2026-12-30",
+"t": "16:00",
+"k": "2026-12-30:agua3",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 3/4 (con la merienda)"
+},
+{
+"f": "2026-12-30",
+"t": "16:30",
+"k": "2026-12-30:ses",
+"title": "⭐ ¡Desafío de lógica, Helena!",
+"body": "Es hora de tu misión: La hora en punto. Tocá para escuchar qué hacer."
+},
+{
+"f": "2026-12-30",
+"t": "21:30",
+"k": "2026-12-30:agua4",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 4/4 (con la cena)"
+},
+{
+"f": "2026-12-31",
+"t": "08:45",
+"k": "2026-12-31:agua1",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 1/4 (al levantarte)"
+},
+{
+"f": "2026-12-31",
+"t": "09:30",
+"k": "2026-12-31:movilidad",
+"title": "🧘 ¡A moverse, Helena!",
+"body": "Movilidad: Movilidad de articulaciones"
+},
+{
+"f": "2026-12-31",
+"t": "10:30",
+"k": "2026-12-31:estudio",
+"title": "📒 ¡Hora de tu tarea, Helena!",
+"body": "Dibujar un deseo y escribir una palabra que lo diga (ej.: MAR, PERRO, LUNA)."
+},
+{
+"f": "2026-12-31",
+"t": "11:00",
+"k": "2026-12-31:leer",
+"title": "🔤 ¡Hora de leer, Helena!",
+"body": "Leer «FELIZ AÑO» con ayuda y 3 tarjetas conocidas."
+},
+{
+"f": "2026-12-31",
+"t": "12:30",
+"k": "2026-12-31:agua2",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 2/4 (con el almuerzo)"
+},
+{
+"f": "2026-12-31",
+"t": "16:00",
+"k": "2026-12-31:agua3",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 3/4 (con la merienda)"
+},
+{
+"f": "2026-12-31",
+"t": "21:30",
+"k": "2026-12-31:agua4",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 4/4 (con la cena)"
+},
+{
+"f": "2027-01-01",
+"t": "08:45",
+"k": "2027-01-01:agua1",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 1/4 (al levantarte)"
+},
+{
+"f": "2027-01-01",
+"t": "12:30",
+"k": "2027-01-01:agua2",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 2/4 (con el almuerzo)"
+},
+{
+"f": "2027-01-01",
+"t": "16:00",
+"k": "2027-01-01:agua3",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 3/4 (con la merienda)"
+},
+{
+"f": "2027-01-01",
+"t": "21:30",
+"k": "2027-01-01:agua4",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 4/4 (con la cena)"
+},
+{
+"f": "2027-01-02",
+"t": "08:45",
+"k": "2027-01-02:agua1",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 1/4 (al levantarte)"
+},
+{
+"f": "2027-01-02",
+"t": "09:15",
+"k": "2027-01-02:movilidad",
+"title": "🧘 ¡A moverse, Helena!",
+"body": "Movilidad: Yoga del mar"
+},
+{
+"f": "2027-01-02",
+"t": "10:00",
+"k": "2027-01-02:ses",
+"title": "⭐ ¡Desafío de lógica, Helena!",
+"body": "Es hora de tu misión: Sudoku 4×4 nivel 2. Tocá para escuchar qué hacer."
+},
+{
+"f": "2027-01-02",
+"t": "11:00",
+"k": "2027-01-02:estudio",
+"title": "📒 ¡Hora de tu tarea, Helena!",
+"body": "Dictado: RANA, ROSA, DEDO, NIDO."
+},
+{
+"f": "2027-01-02",
+"t": "11:30",
+"k": "2027-01-02:leer",
+"title": "🔤 ¡Hora de leer, Helena!",
+"body": "Leer un cuento de 3 frases escrito por mamá o papá."
+},
+{
+"f": "2027-01-02",
+"t": "12:30",
+"k": "2027-01-02:agua2",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 2/4 (con el almuerzo)"
+},
+{
+"f": "2027-01-02",
+"t": "16:00",
+"k": "2027-01-02:agua3",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 3/4 (con la merienda)"
+},
+{
+"f": "2027-01-02",
+"t": "20:00",
+"k": "2027-01-02:entreno",
+"title": "💪 ¡Hora de entrenar, Helena!",
+"body": "Tocá para escuchar los ejercicios de hoy."
+},
+{
+"f": "2027-01-02",
+"t": "20:30",
+"k": "2027-01-02:flex",
+"title": "🤸 ¡Hora de estirar, Helena!",
+"body": "Mariposa, pinza (tocar la punta de los pies), postura del niño y gato-vaca: 20 segundos cada uno, sin rebotar."
+},
+{
+"f": "2027-01-02",
+"t": "21:30",
+"k": "2027-01-02:agua4",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 4/4 (con la cena)"
+},
+{
+"f": "2027-01-03",
+"t": "08:45",
+"k": "2027-01-03:agua1",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 1/4 (al levantarte)"
+},
+{
+"f": "2027-01-03",
+"t": "09:30",
+"k": "2027-01-03:movilidad",
+"title": "🧘 ¡A moverse, Helena!",
+"body": "Movilidad: Yoga de animales"
+},
+{
+"f": "2027-01-03",
+"t": "10:30",
+"k": "2027-01-03:estudio",
+"title": "📒 ¡Hora de tu tarea, Helena!",
+"body": "Escribir TE AMO MAMÁ o TE AMO PAPÁ y decorar."
+},
+{
+"f": "2027-01-03",
+"t": "11:00",
+"k": "2027-01-03:leer",
+"title": "🔤 ¡Hora de leer, Helena!",
+"body": "Leer todas las tarjetas de palabras de las vacaciones."
+},
+{
+"f": "2027-01-03",
+"t": "12:30",
+"k": "2027-01-03:agua2",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 2/4 (con el almuerzo)"
+},
+{
+"f": "2027-01-03",
+"t": "16:00",
+"k": "2027-01-03:agua3",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 3/4 (con la merienda)"
+},
+{
+"f": "2027-01-03",
+"t": "20:00",
+"k": "2027-01-03:plaza",
+"title": "🛝 ¡A la plaza, Helena!",
+"body": "Son 30 minutos de juego. Tocá para ver qué jugamos hoy."
+},
+{
+"f": "2027-01-03",
+"t": "21:30",
+"k": "2027-01-03:agua4",
+"title": "💧 ¡Hora de tomar agua, Helena!",
+"body": "Vaso de agua 4/4 (con la cena)"
+},
+{
+"f": "2027-01-03",
+"t": "22:00",
+"k": "2027-01-03:lectura",
+"title": "📖 ¡Hoy hay cuento!",
+"body": "Hoy lee papá. Cuento: Una sorpresa para Quique."
 }
 ]
